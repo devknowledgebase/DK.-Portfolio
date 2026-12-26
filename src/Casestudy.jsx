@@ -2,6 +2,8 @@ import "./Casestudy.css";
 import { Arrowright, Logo, Perplexity, Notion, Canva, Figma_no_background } from "./assets/icons.jsx";
 import analytics90d from "./assets/analytics-90d.webp";
 import analyticsOverall from "./assets/analytics-overall.webp";
+import analytics90dMobile from "./assets/analytics-90d-mobile.webp";
+import analyticsOverallMobile from "./assets/analytics-overall-mobile.webp";
 
 const stats = [
     { label: "Impressions", value: "164K+" },
@@ -183,18 +185,24 @@ function Casestudy({ onBack }) {
                     <h2>Analytics</h2>
                     <div className="analytics-grid">
                         <figure className="analytics-card">
-                            <img
-                                src={analytics90d}
-                                alt="Pinterest 90-day overall performance analytics (9/27/2026 - 12/26/2026): 146.85k impressions, 9.63k engagements, 108.17k total audience"
-                                loading="lazy"
-                            />
+                            <picture>
+                                <source media="(max-width: 640px)" srcSet={analytics90dMobile} />
+                                <img
+                                    src={analytics90d}
+                                    alt="Pinterest 90-day overall performance analytics (9/27/2026 - 12/26/2026): 146.85k impressions, 9.63k engagements, 108.17k total audience"
+                                    loading="lazy"
+                                />
+                            </picture>
                         </figure>
                         <figure className="analytics-card">
-                            <img
-                                src={analyticsOverall}
-                                alt="Pinterest lifetime overall performance analytics and impressions over time chart: 1.2m impressions, 74.53k engagements, 821.93k total audience"
-                                loading="lazy"
-                            />
+                            <picture>
+                                <source media="(max-width: 640px)" srcSet={analyticsOverallMobile} />
+                                <img
+                                    src={analyticsOverall}
+                                    alt="Pinterest lifetime overall performance analytics and impressions over time chart: 1.2m impressions, 74.53k engagements, 821.93k total audience"
+                                    loading="lazy"
+                                />
+                            </picture>
                         </figure>
                     </div>
                 </section>

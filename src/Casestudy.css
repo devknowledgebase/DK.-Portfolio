@@ -357,6 +357,16 @@
     display: block;
 }
 
+/* Phones use tall app screenshots with rounded bottom corners */
+@media (max-width: 640px) {
+    .analytics-card {
+        width: 100%;
+        max-width: 420px;
+        align-self: center;
+        border-radius: 40px;
+    }
+}
+
 /* Pins Grid Section Styling */
 .pins-grid {
     display: flex;
